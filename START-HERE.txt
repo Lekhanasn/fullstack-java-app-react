@@ -1,0 +1,5 @@
+1. Open this folder in VS Code.
+2. Install JDK 21+, Maven, Node.js 20+ if needed.
+3. Terminal 1: cd backend ; mvn spring-boot:run
+4. Terminal 2: cd frontend ; npm install ; npm run dev
+5. Open http://localhost:5173

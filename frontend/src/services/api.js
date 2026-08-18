@@ -1,0 +1,1 @@
+import axios from 'axios'; const api=axios.create({baseURL:'http://localhost:8080/api',headers:{'Content-Type':'application/json'}}); export const employeeApi={getAll:()=>api.get('/employees'),create:(employee)=>api.post('/employees',employee),update:(id,employee)=>api.put(`/employees/${id}`,employee),remove:(id)=>api.delete(`/employees/${id}`)};
